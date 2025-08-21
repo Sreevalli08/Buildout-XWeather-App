@@ -36,14 +36,14 @@
   border-radius: 5px;
 }
 
-.cards {
+.weather-cards {
   margin-top: 20px;
   display: flex;
   justify-content: center;
   gap: 10px;
 }
 
-.card {
+.weather-card {
   align-items: center;
   width: 150px;
   border-radius: 5px;

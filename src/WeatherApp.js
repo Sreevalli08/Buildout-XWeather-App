@@ -53,27 +53,27 @@ function WeatherApp() {
 
       {/* Loading message */}
 
-      {loading && <p>loading data...</p>}
+      {loading && <p>Loading data...</p>}
 
       {/* Display weather data if available */}
       {weatherData && (
-        <div className="cards">
-          <div className="card">
+        <div className="weather-cards">
+          <div className="weather-card">
             <h3>Temperature</h3>
             <p>{weatherData.current.temp_c} °C</p>
           </div>
 
-          <div className="card">
+          <div className="weather-card">
             <h3>Humidity</h3>
             <p>{weatherData.current.humidity} %</p>
           </div>
 
-          <div className="card">
+          <div className="weather-card">
             <h3>Condition</h3>
             <p>{weatherData.current.condition.text}</p>
           </div>
 
-          <div className="card">
+          <div className="weather-card">
             <h3>Wind Speed</h3>
             <p>{weatherData.current.wind_kph} kph</p>
           </div>
